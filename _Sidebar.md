@@ -1,7 +1,7 @@
 # 📚 ICE-Forensic Docs
 
 <details open>
-  <summary align="left"><b>🇺🇸 English User Guide</b></summary>
+  <summary align="left"><b>🇺🇸 English</b></summary>
   <br>
   
   * [📘 **Usage Guide**](en_howToUse)
@@ -11,7 +11,7 @@
 <br>
 
 <details open>
-  <summary align="left"><b>🇰🇷 한국어 사용자 가이드</b></summary>
+  <summary align="left"><b>🇰🇷 한국어</b></summary>
   <br>
 
   * [📘 **사용법 가이드**](ko_howToUse)
