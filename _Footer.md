@@ -9,4 +9,4 @@
   <img src="https://img.shields.io/github/stars/ParkJeongKyun/ICE-frontend?style=flat-square" alt="stars">
 </p>
 
-<p align="center">ⓒ 2026 <b>Park Jeong-Kyun</b>. Powered by ICE-Forensic.</p>
+<p align="center">ⓒ 2022 <b>Park Jeong-Kyun</b>. Powered by ICE-Forensic.</p>
