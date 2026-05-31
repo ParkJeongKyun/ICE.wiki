@@ -31,9 +31,9 @@
     - 가벼운 순수 헥스 뷰어 모드로 사용 가능합니다.
 - 불필요한 패널은 화면에서 숨기거나 비활성화할 수 있는 설정이 추가되었습니다.
 - 설정하신 모든 값은 브라우저를 종료하고 다시 접속해도 그대로 유지됩니다!
+[issues13](https://github.com/ParkJeongKyun/ICE-frontend/issues/13)
+[issues14](https://github.com/ParkJeongKyun/ICE-frontend/issues/14)
 
-[issues1](https://github.com/ParkJeongKyun/ICE-frontend/issues/14)
-https://github.com/ParkJeongKyun/ICE-frontend/issues/13
 
 
 ### ✨ v2026.03.29
