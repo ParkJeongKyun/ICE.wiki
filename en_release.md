@@ -32,6 +32,9 @@ Here is the update history of how we got to where we are today.
 - Added settings to hide or disable unnecessary panels from the screen.
 - All your configured settings are securely saved and will persist even after restarting your browser!
 
+[issues13](https://github.com/ParkJeongKyun/ICE-frontend/issues/13)
+[issues14](https://github.com/ParkJeongKyun/ICE-frontend/issues/14)
+
 ### ✨ v2026.03.29
 
 - **Improved selection area functionality**
