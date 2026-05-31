@@ -23,6 +23,15 @@ Here is the update history of how we got to where we are today.
 
 ## 🌟 2026
 
+### ✨ v2026.06.01
+- Significantly improved the hex viewer's core logic to ensure seamless and smooth scrolling, even for large files.
+- Added user-customizable UI settings.
+    - You can now configure the bytes per row, offset base, and date format to your preference.
+- Added options to toggle notifications and analysis features on or off.
+    - This allows you to use the application in a lightweight, "pure hex viewer" mode.
+- Added settings to hide or disable unnecessary panels from the screen.
+- All your configured settings are securely saved and will persist even after restarting your browser!
+
 ### ✨ v2026.03.29
 
 - **Improved selection area functionality**
