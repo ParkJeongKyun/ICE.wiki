@@ -29,11 +29,14 @@
     - 줄당 바이트, 오프셋 진법, 날짜 형식 등을 원하는 대로 지정할 수 있습니다.
 - 알림 및 분석 기능을 켜고 끌 수 있는 설정이 추가되었습니다.
     - 가벼운 순수 헥스 뷰어 모드로 사용 가능합니다.
+    - 위치 정보 전송을 비활성화할 수 있는 옵션이 추가되었습니다.
 - 불필요한 패널은 화면에서 숨기거나 비활성화할 수 있는 설정이 추가되었습니다.
+- 의도적으로 삭제된 위치 정보(GPS)를 탐지하고 식별할 수 있도록 개선되었습니다.
 - 설정하신 모든 값은 브라우저를 종료하고 다시 접속해도 그대로 유지됩니다!
 
 [issues13](https://github.com/ParkJeongKyun/ICE-frontend/issues/13)
 [issues14](https://github.com/ParkJeongKyun/ICE-frontend/issues/14)
+[issues15](https://github.com/ParkJeongKyun/ICE-frontend/issues/15)
 
 
 
