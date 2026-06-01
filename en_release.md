@@ -29,11 +29,14 @@ Here is the update history of how we got to where we are today.
     - You can now configure the bytes per row, offset base, and date format to your preference.
 - Added options to toggle notifications and analysis features on or off.
     - This allows you to use the application in a lightweight, "pure hex viewer" mode.
+    - Added an option to disable location data transmission.
 - Added settings to hide or disable unnecessary panels from the screen.
+- Improved the system to detect and flag instances where location metadata (GPS) has been intentionally deleted or wiped.
 - All your configured settings are securely saved and will persist even after restarting your browser!
 
 [issues13](https://github.com/ParkJeongKyun/ICE-frontend/issues/13)
 [issues14](https://github.com/ParkJeongKyun/ICE-frontend/issues/14)
+[issues15](https://github.com/ParkJeongKyun/ICE-frontend/issues/15)
 
 ### ✨ v2026.03.29
 
