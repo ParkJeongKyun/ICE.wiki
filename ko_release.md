@@ -33,11 +33,15 @@
 - 불필요한 패널은 화면에서 숨기거나 비활성화할 수 있는 설정이 추가되었습니다.
 - 의도적으로 삭제된 위치 정보(GPS)를 탐지하고 식별할 수 있도록 개선되었습니다.
 - 설정하신 모든 값은 브라우저를 종료하고 다시 접속해도 그대로 유지됩니다!
+- 사용자가 내용을 더 쉽게 확인할 수 있도록 개인정보 처리방침의 가시성과 디자인을 개선했습니다.
+    - 새롭게 추가된 '위치 정보 전송 비활성화 방법'에 대한 안내가 처리방침에 추가되었습니다.
+- 기존에는 다크 모드가 강제 적용되었으나, 이제 사용자의 기기(OS) 시스템 테마 설정에 맞춰 자동으로 라이트/다크 모드가 적용되도록 개선되었습니다.
 
 [issues13](https://github.com/ParkJeongKyun/ICE-frontend/issues/13)
 [issues14](https://github.com/ParkJeongKyun/ICE-frontend/issues/14)
 [issues15](https://github.com/ParkJeongKyun/ICE-frontend/issues/15)
-
+[issues16](https://github.com/ParkJeongKyun/ICE-frontend/issues/16)
+[issues17](https://github.com/ParkJeongKyun/ICE-frontend/issues/17)
 
 
 ### ✨ v2026.03.29
