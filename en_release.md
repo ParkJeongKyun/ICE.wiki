@@ -33,10 +33,15 @@ Here is the update history of how we got to where we are today.
 - Added settings to hide or disable unnecessary panels from the screen.
 - Improved the system to detect and flag instances where location metadata (GPS) has been intentionally deleted or wiped.
 - All your configured settings are securely saved and will persist even after restarting your browser!
+- Redesigned the Privacy Policy layout for better visibility and a more user-friendly reading experience.
+    - Added clear instructions on how to disable location data transmission.
+- The application now automatically adapts to your device's system theme settings (supporting both Light and Dark modes), replacing the previous dark-mode-only default.
 
 [issues13](https://github.com/ParkJeongKyun/ICE-frontend/issues/13)
 [issues14](https://github.com/ParkJeongKyun/ICE-frontend/issues/14)
 [issues15](https://github.com/ParkJeongKyun/ICE-frontend/issues/15)
+[issues16](https://github.com/ParkJeongKyun/ICE-frontend/issues/16)
+[issues17](https://github.com/ParkJeongKyun/ICE-frontend/issues/17)
 
 ### ✨ v2026.03.29
 
