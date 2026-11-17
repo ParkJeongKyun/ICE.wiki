@@ -22,6 +22,6 @@
 
 ### 🔗 Quick Links
 [![Website](https://img.shields.io/badge/Website-Click-blue?style=flat-square)](https://ice-forensic.com)
-[![Issues](https://img.shields.io/badge/Issues-Report-red?style=flat-square)](https://github.com/ParkJeongKyun/ICE-frontend/issues)
+[![Issues](https://img.shields.io/badge/Issues-Report-red?style=flat-square)](https://github.com/ParkJeongKyun/ICE/issues)
 
 <p align="center">ⓒ 2026 Park Jeong-Kyun</p>

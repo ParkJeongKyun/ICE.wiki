@@ -11,7 +11,7 @@ We will update them as quickly and stably as possible :)
 - **Advanced Search Capabilities**
   - Improved search logic for faster and more precise data exploration
 - **Expanded Analysis Formats**
-  - Support for analyzing various file types in addition to image files
+  - Support for more file types such as ELF and APK, following images and executables (PE)
 - **Data Editor**
   - Direct editing and modification of Hex data and metadata
 - **Authentication & Extension Tools**
@@ -22,6 +22,37 @@ We will update them as quickly and stably as possible :)
 Here is the update history of how we got to where we are today.
 
 ## 🌟 2026
+
+### ✨ v2026.11.18
+- **Connect an AI Agent (Experimental)**
+    - AI agents such as Claude Code can now analyze the files you opened in ICE. ([WebMCP](https://developer.chrome.com/docs/ai/webmcp))
+    - Supports listing files, hex view, search, EXIF/PNG/PE results, string extraction, hashes and moving the hex viewer.
+    - Everything except moving the view is read-only, and only the results the agent asks for are shared.
+    - See the [How to Use](en_howToUse#12-connect-an-ai-agent-experimental) guide to connect.
+- Fixed memory piling up after repeated searches in large files. (About 1.3 GB → 0.4 GB for a 1 GB file)
+- The logo now freezes when you hover over it and shatters when you click it :)
+- Redesigned the developer profile page.
+- Removed the gray box that appeared when tapping the logo on mobile.
+- Added the data shared when you connect an AI agent to the Privacy Policy.
+- Added a security policy explaining how to report vulnerabilities.
+
+[issues19](https://github.com/ParkJeongKyun/ICE/issues/19)
+[issues20](https://github.com/ParkJeongKyun/ICE/issues/20)
+
+### ✨ v2026.11.16
+- Updated libraries to their latest versions.
+- Cleaned up site addresses and the sitemap so the site shows up better in search engines.
+
+### ✨ v2026.11.04
+- **Added Windows executable (PE) analysis**
+    - View the headers, sections, imports/exports, digital signatures, version info and more of Windows executables (EXE, DLL, SYS).
+    - Turn on PE analysis in Settings to use it.
+- Split the analysis engine by feature.
+    - Only the engines you need are downloaded and kept in your browser.
+    - In Settings, you can turn each engine on or off, or delete a saved engine and download it again.
+- Renamed the repository from ICE-frontend to [ICE](https://github.com/ParkJeongKyun/ICE).
+
+[issues18](https://github.com/ParkJeongKyun/ICE/issues/18)
 
 ### ✨ v2026.06.01
 - Significantly improved the hex viewer's core logic to ensure seamless and smooth scrolling, even for large files.
@@ -37,11 +68,11 @@ Here is the update history of how we got to where we are today.
     - Added clear instructions on how to disable location data transmission.
 - The application now automatically adapts to your device's system theme settings (supporting both Light and Dark modes), replacing the previous dark-mode-only default.
 
-[issues13](https://github.com/ParkJeongKyun/ICE-frontend/issues/13)
-[issues14](https://github.com/ParkJeongKyun/ICE-frontend/issues/14)
-[issues15](https://github.com/ParkJeongKyun/ICE-frontend/issues/15)
-[issues16](https://github.com/ParkJeongKyun/ICE-frontend/issues/16)
-[issues17](https://github.com/ParkJeongKyun/ICE-frontend/issues/17)
+[issues13](https://github.com/ParkJeongKyun/ICE/issues/13)
+[issues14](https://github.com/ParkJeongKyun/ICE/issues/14)
+[issues15](https://github.com/ParkJeongKyun/ICE/issues/15)
+[issues16](https://github.com/ParkJeongKyun/ICE/issues/16)
+[issues17](https://github.com/ParkJeongKyun/ICE/issues/17)
 
 ### ✨ v2026.03.29
 

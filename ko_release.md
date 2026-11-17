@@ -11,7 +11,7 @@
 - **검색 기능 고도화**
   - 더욱 빠르고 정밀한 데이터 탐색을 위한 검색 로직 개선
 - **분석 포맷 확장**
-  - 기존 이미지 파일 외에도 다양한 형태의 파일 분석 지원
+  - 이미지, 실행 파일(PE)에 이어 ELF, APK 등 더 많은 파일 분석 지원
 - **데이터 편집기**
   - 헥스(Hex) 데이터 및 메타데이터 직접 수정 및 편집 기능
 - **인증 및 확장 도구**
@@ -22,6 +22,37 @@
 지금의 모습이 되기까지, 그동안의 업데이트 기록입니다.
 
 ## 🌟 2026년
+
+### ✨ v2026.11.18
+- **AI 에이전트 연결 (실험 기능)**
+    - Claude Code 같은 AI 에이전트가 ICE에 열어 둔 파일을 직접 분석할 수 있도록 분석 도구를 제공합니다. ([WebMCP](https://developer.chrome.com/docs/ai/webmcp))
+    - 파일 목록, 헥스 보기, 검색, EXIF·PNG·PE 분석 결과, 문자열 추출, 해시, 헥스 뷰어 위치 이동을 지원합니다.
+    - 화면 이동 외에는 모두 읽기 전용이며, 에이전트가 요청한 결과만 전달됩니다.
+    - 연결 방법은 [사용법](ko_howToUse#12-ai-에이전트-연결-실험-기능)을 확인해 주세요.
+- 큰 파일에서 검색을 여러 번 하면 메모리가 계속 쌓이던 문제를 수정했습니다. (1GB 파일 기준 약 1.3GB → 0.4GB)
+- 로고에 마우스를 올리면 얼어붙고, 누르면 얼음이 깨지는 효과를 추가했습니다 :)
+- 개발자 소개 페이지 디자인을 개편했습니다.
+- 모바일에서 로고를 누를 때 생기던 회색 상자를 없앴습니다.
+- 개인정보 처리방침에 AI 에이전트 연결 시 전달되는 데이터 항목을 추가했습니다.
+- 보안 취약점 제보 방법(보안 정책)을 추가했습니다.
+
+[issues19](https://github.com/ParkJeongKyun/ICE/issues/19)
+[issues20](https://github.com/ParkJeongKyun/ICE/issues/20)
+
+### ✨ v2026.11.16
+- 라이브러리를 최신 버전으로 업데이트했습니다.
+- 검색 엔진에 사이트가 더 잘 노출되도록 사이트 주소와 사이트맵을 정리했습니다.
+
+### ✨ v2026.11.04
+- **실행 파일(PE) 분석 기능 추가**
+    - Windows 실행 파일(EXE, DLL, SYS)의 헤더, 섹션, 임포트/익스포트, 디지털 서명, 버전 정보 등을 볼 수 있습니다.
+    - 설정에서 PE 분석을 켜면 사용할 수 있습니다.
+- 분석 엔진을 기능별로 나눴습니다.
+    - 필요한 엔진만 내려받아 브라우저에 저장해 두고 씁니다.
+    - 설정에서 엔진별로 켜고 끄거나, 저장된 엔진을 지우고 다시 받을 수 있습니다.
+- 저장소 이름을 ICE-frontend에서 [ICE](https://github.com/ParkJeongKyun/ICE)로 바꿨습니다.
+
+[issues18](https://github.com/ParkJeongKyun/ICE/issues/18)
 
 ### ✨ v2026.06.01
 - 헥스 뷰어 코어 로직을 개선하여, 대용량 파일도 끊김 없이 부드럽게 스크롤되도록 성능을 대폭 높였습니다. 
@@ -37,11 +68,11 @@
     - 새롭게 추가된 '위치 정보 전송 비활성화 방법'에 대한 안내가 처리방침에 추가되었습니다.
 - 기존에는 다크 모드가 강제 적용되었으나, 이제 사용자의 기기(OS) 시스템 테마 설정에 맞춰 자동으로 라이트/다크 모드가 적용되도록 개선되었습니다.
 
-[issues13](https://github.com/ParkJeongKyun/ICE-frontend/issues/13)
-[issues14](https://github.com/ParkJeongKyun/ICE-frontend/issues/14)
-[issues15](https://github.com/ParkJeongKyun/ICE-frontend/issues/15)
-[issues16](https://github.com/ParkJeongKyun/ICE-frontend/issues/16)
-[issues17](https://github.com/ParkJeongKyun/ICE-frontend/issues/17)
+[issues13](https://github.com/ParkJeongKyun/ICE/issues/13)
+[issues14](https://github.com/ParkJeongKyun/ICE/issues/14)
+[issues15](https://github.com/ParkJeongKyun/ICE/issues/15)
+[issues16](https://github.com/ParkJeongKyun/ICE/issues/16)
+[issues17](https://github.com/ParkJeongKyun/ICE/issues/17)
 
 
 ### ✨ v2026.03.29

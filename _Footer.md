@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://github.com/ParkJeongKyun/ICE-frontend/issues">🐞 Report Bug</a> • 
-  <a href="https://github.com/ParkJeongKyun/ICE-frontend/wiki">📖 Documentation</a> • 
+  <a href="https://github.com/ParkJeongKyun/ICE/issues">🐞 Report Bug</a> • 
+  <a href="https://github.com/ParkJeongKyun/ICE/wiki">📖 Documentation</a> • 
   <a href="https://ko-fi.com/iceforensic">☕ Support Project</a> •
   <a href="mailto:dbzoseh84@gmail.com">✉️ Contact Me</a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/license/ParkJeongKyun/ICE-frontend?style=for-the-badge&color=blue" alt="license">
-  <img src="https://img.shields.io/github/stars/ParkJeongKyun/ICE-frontend?style=for-the-badge&color=gold" alt="stars">
-  <img src="https://img.shields.io/github/issues/ParkJeongKyun/ICE-frontend?style=for-the-badge&color=red" alt="issues">
+  <img src="https://img.shields.io/github/license/ParkJeongKyun/ICE?style=for-the-badge&color=blue" alt="license">
+  <img src="https://img.shields.io/github/stars/ParkJeongKyun/ICE?style=for-the-badge&color=gold" alt="stars">
+  <img src="https://img.shields.io/github/issues/ParkJeongKyun/ICE?style=for-the-badge&color=red" alt="issues">
 </p>
 
 <p align="center">

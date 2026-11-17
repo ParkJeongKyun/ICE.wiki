@@ -1,30 +1,44 @@
 # 📚 ICE-Forensic Documentation
 
-**ICE-Forensic** is a high-performance, web-based digital forensic tool designed for instant static analysis. No installation, no complex environment setup—just professional-grade forensic analysis directly in your browser.
+**ICE-Forensic** is a free, web-based hex viewer and digital forensic tool. No installation, no setup: open a file in your browser and start analyzing.
+
+- 🌐 Website: https://www.ice-forensic.com
+- 📘 Guides: [English](en_howToUse) · [한국어](ko_howToUse)
+- 📜 Release Notes: [English](en_release) · [한국어](ko_release)
+
+![ICE-Forensic](https://raw.githubusercontent.com/wiki/ParkJeongKyun/ICE/images/en/photo.png)
 
 ---
 
 ### 🔍 Core Features
 
-* **Advanced File Signature Analysis**
-  Go beyond simple file extensions. ICE-Forensic inspects the **Magic Bytes** of any file to verify its true identity and detect potential forgeries or hidden data.
+* **Hex Viewer**
+  Smoothly browse files of any size, select bytes, jump to offsets, search hex or text, and inspect values as integers, floats, times and more.
 
-* **Comprehensive Metadata Extraction**
-  Automatically extract deep metadata from various file formats, including **EXIF data** from images, document properties, and executable headers.
+* **True File Type Detection**
+  ICE checks the file signature (magic bytes), not the extension, to show the real format and catch faked extensions.
+
+* **Image Metadata**
+  EXIF tags with their exact offsets, GPS location on a map, thumbnails and PNG text chunks (including AI image prompts).
+
+* **Windows Executables (PE)**
+  Headers, sections, imports/exports, digital signatures, version info, entropy and import hash.
+
+* **Hashes & Converters**
+  MD5, SHA-1, SHA-256, SHA-512, plus Base64/Hex conversion.
+
+* **AI Agent Tools (Experimental)**
+  Let AI agents such as Claude Code analyze the files you opened in ICE via WebMCP.
 
 * **⚡ 100% Client-Side Processing**
-  Privacy is our priority. All analysis is performed locally on your machine. **Your sensitive forensic data never leaves your browser** and is never uploaded to any server.
+  All analysis runs locally in your browser. **Your files are never uploaded** to any server.
 
 ---
 
-### 🚀 Quick Start Guide
+### 🚀 Quick Start
 
-1. **Select:** Drag and drop your target file into the analysis zone or click to upload.
-2. **Analyze:** The engine automatically identifies the file type and extracts available metadata in real-time.
-3. **Report:** Review the structured analysis report and export the results for your investigation.
+1. **Open**: Drag and drop a file onto https://www.ice-forensic.com, or click **Open**.
+2. **Analyze**: ICE detects the file type and shows the analysis results right away.
+3. **Investigate**: Use search, the data inspector and offset jumps to dig into the bytes.
 
----
-
-### 📖 External Resources
-
-For detailed manuals, technical specifications, and version history, please visit our official GitHub repository.
+For details, see the [How to Use](en_howToUse) guide.
