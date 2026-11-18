@@ -4,7 +4,7 @@
 
 - 🌐 Website: https://www.ice-forensic.com
 - 📘 Guides: [English](en_howToUse) · [한국어](ko_howToUse)
-- 📜 Release Notes: [English](en_release) · [한국어](ko_release)
+- 📜 Release Notes: [GitHub Releases](https://github.com/ParkJeongKyun/ICE/releases) (earlier history: [English](en_release) · [한국어](ko_release))
 
 ![ICE-Forensic](https://raw.githubusercontent.com/wiki/ParkJeongKyun/ICE/images/en/photo.png)
 
