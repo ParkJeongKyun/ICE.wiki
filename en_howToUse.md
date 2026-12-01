@@ -122,6 +122,7 @@ The image is never uploaded; **only the parts you open are read, inside your bro
 - A tab opened from an image shows its path, `image › partition › folder › file`, above the hex viewer. Click it to jump to that place in the Explorer.
 - **File Info** shows the path in the image, the created/accessed times and the MFT number. For an E01 image tab, it shows the case number, examiner, acquisition time and the MD5 recorded at acquisition.
 - The search box above the Explorer finds names **in folders that have already been loaded**.
+- Drag the bottom edge of the Explorer or the File List to change its height. Your browser remembers it.
 - Keyboard: ↑↓ to move, Enter to open, ← → to collapse/expand, Backspace in the File List for the parent folder
 
 **Deleted files**
