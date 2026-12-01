@@ -4,7 +4,7 @@ ICE is a hex viewer and file analysis tool that runs right in your browser with 
 Your files are **never uploaded. They are analyzed only inside your browser.**
 
 - Website: https://www.ice-forensic.com
-- Screenshots in this guide are from v2026.11.18.
+- Screenshots in this guide are from v2026.11.18 (the disk image explorer and Settings from v2026.12.01).
 
 ## Contents
 
@@ -14,13 +14,14 @@ Your files are **never uploaded. They are analyzed only inside your browser.**
 4. [Image Analysis (EXIF, Map)](#4-image-analysis-exif-map)
 5. [PNG Text Chunks](#5-png-text-chunks)
 6. [Executable Analysis (PE)](#6-executable-analysis-pe)
-7. [Search](#7-search)
-8. [Data Inspector](#8-data-inspector)
-9. [Hash and Data Converter](#9-hash-and-data-converter)
-10. [Settings](#10-settings)
-11. [Mobile](#11-mobile)
-12. [Connect an AI Agent (Experimental)](#12-connect-an-ai-agent-experimental)
-13. [Other Tools](#13-other-tools)
+7. [Disk Image Explorer (dd, E01)](#7-disk-image-explorer-dd-e01)
+8. [Search](#8-search)
+9. [Data Inspector](#9-data-inspector)
+10. [Hash and Data Converter](#10-hash-and-data-converter)
+11. [Settings](#11-settings)
+12. [Mobile](#12-mobile)
+13. [Connect an AI Agent (Experimental)](#13-connect-an-ai-agent-experimental)
+14. [Other Tools](#14-other-tools)
 
 ---
 
@@ -48,6 +49,7 @@ What to check in **File Info**
 - **MIME Type**: the real format detected from the **file content (signature)**, not from the extension.
 - **Appropriate Extension**: the extension that matches the content. If it differs from the file name, the extension may have been faked.
 - **Used Analysis Engines**: which analysis engines were used for this file.
+- **Analysis**: what the analysis found (Done, Nothing found, Not an analyzed type, Turned off in settings, and so on). A notice appears only when a slow analysis finds something.
 
 ## 3. Hex Viewer
 
@@ -61,7 +63,7 @@ What to check in **File Info**
 When you open a photo, you see its thumbnail, a map of where it was taken and its EXIF data (see [Screen Layout](#2-screen-layout)).
 
 - **Map**: if the photo has GPS coordinates, ICE shows the location and address.
-  - **Only the coordinates** are sent to OpenStreetMap to draw the map and look up the address. You can turn this off in [Settings](#10-settings).
+  - **Only the coordinates** are sent to OpenStreetMap to draw the map and look up the address. You can turn this off in [Settings](#11-settings).
   - ICE also tells you when the location was deliberately wiped (0, 0).
 - **Exif Info / IFD Info**: byte order, EXIF start and end offsets, and the IFD structure.
 
@@ -86,14 +88,56 @@ When you open a photo, you see its thumbnail, a map of where it was taken and it
 
 ICE analyzes the structure of Windows executables (EXE, DLL, SYS).
 
-1. Turn on [Settings](#10-settings) → Analysis Engines (WASM) → **PE Analysis (EXE/DLL)**. (Off by default)
+1. Turn on [Settings](#11-settings) → Analysis Engines (WASM) → **PE Analysis (EXE/DLL)**. (Off by default)
 2. Open an executable.
 
 - Basics: architecture, entropy, compile time, entry point, import hash (ImpHash), Authentihash
 - Headers (DOS, file, optional), sections, imports/exports, digital signatures, version info, TLS and more
 - High entropy may mean the file is packed or encrypted.
 
-## 7. Search
+## 7. Disk Image Explorer (dd, E01)
+
+![Disk image explorer](https://raw.githubusercontent.com/wiki/ParkJeongKyun/ICE/images/en/disk.png)
+
+Browse the partitions, folders and files inside a disk image, much like FTK Imager, and analyze any file in it right away.
+The image is never uploaded; **only the parts you open are read, inside your browser**, so even images of tens of GB open quickly.
+
+| Item | Supported |
+| --- | --- |
+| Image formats | raw (dd, img, …), E01 (including split E01) |
+| Partitions | MBR (including extended partitions), GPT, volumes without a partition table |
+| Filesystems | FAT12/16/32, NTFS (exFAT and ext are recognized but cannot be browsed yet) |
+
+**Opening**
+
+- Open a disk image and it is added to the **Explorer** on the left automatically.
+- If you turn this off in [Settings](#11-settings), use the **Add to Explorer** button above the hex viewer. Disk images found inside another image are added with the same button.
+- **Split E01**: open E01, E02… one after another and they join into one image. If some parts are missing, click **Add Remaining Files** in the Explorer and select them.
+- Remove an image with the `X` on its row.
+
+**Browsing**
+
+- Click a folder or partition to see its contents in the **File List** above the tabs. Sort by size, modified/created/accessed time or MFT number by clicking a column header.
+- Click a file (double-click or Enter in the File List) to open it in a new tab with the hex viewer, EXIF, PE analysis, search and hashes. The download button saves the file.
+- A tab opened from an image shows its path, `image › partition › folder › file`, above the hex viewer. Click it to jump to that place in the Explorer.
+- **File Info** shows the path in the image, the created/accessed times and the MFT number. For an E01 image tab, it shows the case number, examiner, acquisition time and the MD5 recorded at acquisition.
+- The search box above the Explorer finds names **in folders that have already been loaded**.
+- Keyboard: ↑↓ to move, Enter to open, ← → to collapse/expand, Backspace in the File List for the parent folder
+
+**Deleted files**
+
+- Deleted entries are shown with a strikethrough, and the File List shows how many are deleted.
+- FAT: deleted entries are found and their long names are restored where possible (the first letter may appear as `_`).
+- NTFS: records still in the MFT are found. Files whose original folder is unknown are gathered under `$OrphanFiles`.
+- The content of a deleted file may already be overwritten.
+
+**Good to know**
+
+- Files inside E01 images and NTFS-compressed files can be opened up to 1 GB each.
+- FAT stores times without a time zone, so they are shown as recorded; NTFS times are converted to your browser's time zone.
+- A drive that was (quick-)formatted has an empty filesystem, so the Explorer shows it empty. Files from before the format are not searched for yet.
+
+## 8. Search
 
 ![Search results](https://raw.githubusercontent.com/wiki/ParkJeongKyun/ICE/images/en/search.png)
 
@@ -106,7 +150,7 @@ ICE analyzes the structure of Windows executables (EXE, DLL, SYS).
 - Searching runs in the background so the browser does not freeze, even on large files.
 - Up to 1,000 matches are shown.
 
-## 8. Data Inspector
+## 9. Data Inspector
 
 <img src="https://raw.githubusercontent.com/wiki/ParkJeongKyun/ICE/images/en/inspector.png" alt="Data Inspector" width="500">
 
@@ -119,14 +163,14 @@ Shows the bytes at the selected position interpreted in many formats.
   - `»`: move forward from the current position by that value (relative offset)
   - `>`: go to that value counted from the start of the file (absolute offset)
 
-## 9. Hash and Data Converter
+## 10. Hash and Data Converter
 
 <img src="https://raw.githubusercontent.com/wiki/ParkJeongKyun/ICE/images/en/tools.png" alt="Calculate Hash and Data Converter" width="500">
 
 - **Calculate Hash**: click SHA256, SHA512, MD5 or SHA1 to hash the whole file. Use the button next to the result to copy it.
 - **Data Converter**: encode or decode Base64 and hex. **Swap** exchanges the input and output.
 
-## 10. Settings
+## 11. Settings
 
 ![Settings](https://raw.githubusercontent.com/wiki/ParkJeongKyun/ICE/images/en/settings.png)
 
@@ -137,19 +181,20 @@ Click the gear icon in the top menu. Settings are saved in your browser and kept
 | Language, Theme | 한국어/English; Light, Dark or System |
 | Notifications | Turn off messages such as "analysis complete" (errors are always shown) |
 | Analysis Engines (WASM) | Turn all analysis, image analysis (EXIF, text chunks, location data transmission) and PE analysis on or off. The trash icon deletes an engine's cache and downloads it again |
+| Add disk images automatically | Add disk images to the Explorer as soon as you open them (on by default) |
 | UI | Bytes per line, number base for offsets, encoding, date format |
 | Panels | Hide the left/right panels or individual sections |
 
 With all analysis turned off, ICE works as a lightweight hex viewer.
 
-## 11. Mobile
+## 12. Mobile
 
 <img src="https://raw.githubusercontent.com/wiki/ParkJeongKyun/ICE/images/en/mobile.png" alt="Mobile screen" width="360">
 
 - On mobile, the **Info / Tools** tabs are below the hex viewer.
 - All features work the same as on desktop.
 
-## 12. Connect an AI Agent (Experimental)
+## 13. Connect an AI Agent (Experimental)
 
 AI agents such as Claude Code can analyze the files you opened in ICE. ([WebMCP](https://developer.chrome.com/docs/ai/webmcp))
 
@@ -177,13 +222,16 @@ AI agents such as Claude Code can analyze the files you opened in ICE. ([WebMCP]
 | `ice_strings` | ASCII / UTF-16LE strings |
 | `ice_hash` | MD5, SHA-1, SHA-256, SHA-512 |
 | `ice_show_offset` | Moves the hex viewer to a position |
+| `ice_disk_add` | Adds an open disk image (dd, E01) to the Explorer |
+| `ice_disk_list` | Lists images and partitions, or a folder (including deleted files) |
+| `ice_disk_open` | Opens a file inside an image as a new tab (to analyze with the other tools) |
 
-- Everything except moving the view is **read-only**, and your files are never modified.
+- Except for moving the view, adding an image to the Explorer and opening a file from an image as a tab, everything is **read-only**, and no tool ever modifies your files.
 - Only the analysis results the agent asks for are sent to the agent (and its AI service). See the [Privacy Policy](https://www.ice-forensic.com/en/privacy) for details.
 - Files the agent uploads must be inside the folder where you started Claude Code.
 - This is an experimental Chrome feature, so it may change or stop working.
 
-## 13. Other Tools
+## 14. Other Tools
 
 Found under **Tools** in the top menu.
 

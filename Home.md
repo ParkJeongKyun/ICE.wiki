@@ -24,6 +24,9 @@
 * **Windows Executables (PE)**
   Headers, sections, imports/exports, digital signatures, version info, entropy and import hash.
 
+* **Disk Image Explorer**
+  Browse partitions, folders and deleted files inside dd/E01 disk images (FAT, NTFS) and open any file in them for analysis, like FTK Imager.
+
 * **Hashes & Converters**
   MD5, SHA-1, SHA-256, SHA-512, plus Base64/Hex conversion.
 
