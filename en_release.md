@@ -1,3 +1,5 @@
+> 📢 **This page moved to https://docs.ice-forensic.com/en/release.** This wiki is no longer updated.
+
 > 📢 **Release notes for v2026.03.29 and later are on [GitHub Releases](https://github.com/ParkJeongKyun/ICE/releases).**
 > This page keeps the earlier history (v2022.06.23 to v2026.03.18).
 

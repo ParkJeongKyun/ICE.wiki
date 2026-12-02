@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/ParkJeongKyun/ICE/issues">🐞 Report Bug</a> • 
-  <a href="https://github.com/ParkJeongKyun/ICE/wiki">📖 Documentation</a> • 
+  <a href="https://docs.ice-forensic.com/">📖 Documentation</a> • 
   <a href="https://ko-fi.com/iceforensic">☕ Support Project</a> •
   <a href="mailto:dbzoseh84@gmail.com">✉️ Contact Me</a>
 </p>

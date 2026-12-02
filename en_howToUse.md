@@ -1,3 +1,5 @@
+> 📢 **This guide moved to https://docs.ice-forensic.com/en/guide.** This wiki is no longer updated.
+
 # 📘 How to Use
 
 ICE is a hex viewer and file analysis tool that runs right in your browser with nothing to install.

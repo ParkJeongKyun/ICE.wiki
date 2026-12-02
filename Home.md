@@ -1,3 +1,5 @@
+> 📢 **Docs moved to https://docs.ice-forensic.com/** ([한국어](https://docs.ice-forensic.com/) · [English](https://docs.ice-forensic.com/en/)). This wiki is no longer updated.
+
 # 📚 ICE-Forensic Documentation
 
 **ICE-Forensic** is a free, web-based hex viewer and digital forensic tool. No installation, no setup: open a file in your browser and start analyzing.

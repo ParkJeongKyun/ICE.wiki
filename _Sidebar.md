@@ -1,3 +1,5 @@
+> 📢 **Docs moved to [docs.ice-forensic.com](https://docs.ice-forensic.com/)**
+
 # 📚 ICE-Forensic Docs
 
 <details open>
