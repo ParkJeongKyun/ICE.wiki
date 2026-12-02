@@ -1,4 +1,4 @@
-> 📢 **이 문서는 https://docs.ice-forensic.com/guide 로 옮겼습니다.** 이 위키는 더 이상 고치지 않습니다.
+> 📢 **이 문서는 https://docs.ice-forensic.com/ko/guide 로 옮겼습니다.** 이 위키는 더 이상 고치지 않습니다.
 
 # 📘 사용법
 

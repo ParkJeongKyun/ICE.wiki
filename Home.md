@@ -1,4 +1,4 @@
-> 📢 **Docs moved to https://docs.ice-forensic.com/** ([한국어](https://docs.ice-forensic.com/) · [English](https://docs.ice-forensic.com/en/)). This wiki is no longer updated.
+> 📢 **Docs moved to https://docs.ice-forensic.com/** ([한국어](https://docs.ice-forensic.com/ko/) · [English](https://docs.ice-forensic.com/en/)). This wiki is no longer updated.
 
 # 📚 ICE-Forensic Documentation
 

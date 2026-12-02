@@ -1,4 +1,4 @@
-> 📢 **이 문서는 https://docs.ice-forensic.com/release 로 옮겼습니다.** 이 위키는 더 이상 고치지 않습니다.
+> 📢 **이 문서는 https://docs.ice-forensic.com/ko/release 로 옮겼습니다.** 이 위키는 더 이상 고치지 않습니다.
 
 > 📢 **v2026.03.29 이후 릴리즈 노트는 [GitHub Releases](https://github.com/ParkJeongKyun/ICE/releases)에서 확인하세요.**
 > 이 페이지는 이전 기록(v2022.06.23 ~ v2026.03.18) 보관용입니다.
